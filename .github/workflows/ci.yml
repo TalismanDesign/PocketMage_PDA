@@ -56,7 +56,7 @@ jobs:
         uses: actions/cache@v4
         with:
           path: ~/.platformio
-          key: pio-${{ runner.os }}-${{ hashFiles('Code/PocketMageOS/platformio.ini', 'Code/PocketMageOS/components/**') }}
+          key: pio-${{ runner.os }}-${{ hashFiles('Code/PocketMageOS/platformio.ini', 'Code/PocketMageOS/partitions.csv', 'Code/PocketMageOS/components/**', 'Code/PocketMageOS/scripts/**', 'Code/PocketMageOS/assets/**', 'Code/PocketMageOS/src/i18n/**', 'Code/PocketMageOS/lib/PocketMage_SDK/pocketmage_i18n/**') }}
 
       - name: Install PlatformIO
         run: |

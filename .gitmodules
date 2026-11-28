@@ -20,3 +20,9 @@
 [submodule "Code/PocketMageOS/lib/JPEGdec"]
 	path = Code/PocketMageOS/lib/JPEGdec
 	url = https://github.com/bitbank2/JPEGdec.git
+[submodule "Code/PocketMageOS/lib/U8g2_for_Adafruit_GFX"]
+	path = Code/PocketMageOS/lib/U8g2_for_Adafruit_GFX
+	url = https://github.com/NellowTCS/U8g2_for_Adafruit_GFX
+[submodule "Code/PocketMageOS/lib/U8g2"]
+	path = Code/PocketMageOS/lib/U8g2
+	url = https://github.com/NellowTCS/U8g2
