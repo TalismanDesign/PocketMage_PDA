@@ -23,6 +23,8 @@
 [submodule "Code/PocketMageOS/lib/U8g2_for_Adafruit_GFX"]
 	path = Code/PocketMageOS/lib/U8g2_for_Adafruit_GFX
 	url = https://github.com/NellowTCS/U8g2_for_Adafruit_GFX
+	branch = combined
 [submodule "Code/PocketMageOS/lib/U8g2/U8g2"]
 	path = Code/PocketMageOS/lib/U8g2/U8g2
 	url = https://github.com/NellowTCS/U8g2
+	branch = combined
