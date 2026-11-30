@@ -1,0 +1,38 @@
+{
+  "name": "U8g2",
+  "keywords": "display, lcd, oled, eink",
+  "description": "U8glib v2: Arduino Monochrome Graphics Library",
+  "homepage": "https://github.com/olikraus/u8g2/wiki",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/olikraus/u8g2.git"
+  },
+  "version": "2.37.1",
+  "license": "BSD-2-Clause",
+  "authors": {
+    "name": "Oliver Kraus",
+    "email": "olikraus@gmail.com",
+    "maintainer": true
+  },
+  "headers": [
+    "U8g2lib.h",
+    "U8x8lib.h",
+    "u8g2.h",
+    "u8x8.h"
+  ],
+  "frameworks": "arduino",
+  "platforms": "*",
+  "build": {
+    "srcDir": "U8g2",
+    "includeDir": "U8g2/cppsrc",
+    "srcFilter": [
+      "+<csrc/*.c>",
+      "+<cppsrc/*.cpp>"
+    ],
+    "flags": [
+      "-IU8g2/csrc",
+      "-IU8g2/cppsrc"
+    ],
+    "libLDFMode": "chain+"
+  }
+}
