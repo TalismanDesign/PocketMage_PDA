@@ -102,6 +102,10 @@
           ""
         ],
         [
+          "clearance|76892999|66410000|b6bdf336-3fab-4e54-888a-7375ea9b19a4|ca5ca5aa-d128-44f6-a33c-a8f5ac9238bd",
+          ""
+        ],
+        [
           "clearance|80605285|60754760|0ab2b821-4d19-495a-b2d9-cac5818d6975|ca5ca5aa-d128-44f6-a33c-a8f5ac9238bd",
           ""
         ],
@@ -187,10 +191,6 @@
         ],
         [
           "shorting_items|72103000|60760000|67c5686e-f610-404b-ba3a-d972151899e3|79d8e19a-71de-4827-ab7b-5b68b38d1734",
-          ""
-        ],
-        [
-          "shorting_items|73072999|66409999|a360e769-c57e-4501-9e39-43ad4c60fb58|b6bdf336-3fab-4e54-888a-7375ea9b19a4",
           ""
         ],
         [
@@ -1197,7 +1197,7 @@
         "uuid": "27f6da08-d577-4cbc-bc28-d5ccd6184aca"
       }
     ],
-    "used_designators": "",
+    "used_designators": "R10,R21",
     "variants": []
   },
   "sheets": [
